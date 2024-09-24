@@ -54,7 +54,7 @@ OBS, or Open Broadcaster Software, is a free and open-source software for video 
 
 As we have already discussed, KH Switcher is like a remote control for OBS. It talks to OBS and switches between different camera views or video sources that we set up. OBS then sends the video feed to Zoom using a tool built into OBS called a Virtual Camera. This Virtual Camera appears in Zoom as webcam and is how we will send everything, videos and camera shots, to Zoom. 
 
-![The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.](https://picsum.photos/200/300)
+![The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.](https://obsproject.com/assets/images/features-new/hero.png)
 
 The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.
 
