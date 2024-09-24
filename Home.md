@@ -19,13 +19,13 @@ There are three key parts to the setup that work together:
 1. OBS
 2. KH Switcher running in server mode
 
-   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" height="125">
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" max height="125">
 
    _KH Switcher when running in server mode._
     
 3. KH Switcher running in client mode
 
-   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" height="125">
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" max height="125">
 
    _Example of what KH Switcher may look like when running in client mode._
     
