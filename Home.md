@@ -2,6 +2,13 @@
 
 <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max-width="800">
 
+***
+
+⚠️ Warning: Under Construction ⚠️<br>
+This wiki is currently a work in progress. Content may be incomplete, outdated, or subject to change. Please check back later for updates, and feel free to reach out if you have any questions or need assistance!
+
+***
+
 To get started find a topic below:
 
 * [How Does KH Switcher Work](#How-does-it-work)
