@@ -1,6 +1,6 @@
 # Welcome to the KH Switcher wiki!
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max height="200">
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max width="800">
 
 To get started find a topic below:
 
@@ -33,7 +33,7 @@ There are three key parts to the setup that work together:
 The program KH Switcher can be setup to run as either a server or client by changing the configuration file. As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. 
 
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max height="250">
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max width="800">
 
 For example, a congregation may have two individual computers, one acting as the main media computer, and another that a brother operates to be a zoom attendant. In this situation OBS and KH Switcher (Sever) is installed on the media computer as this is where the camera and audio are connected and zoom is hosted. The brother operating this computer has three buttons and is in charge of selecting what is shown on the Kingdom Hall monitors (JW Library, Only M, Zoom). 
 
@@ -57,7 +57,7 @@ OBS, or Open Broadcaster Software, is a free and open-source software for video 
 
 As we have already discussed, KH Switcher is like a remote control for OBS. It talks to OBS and switches between different camera views or video sources that we set up. OBS then sends the video feed to Zoom using a tool built into OBS called a Virtual Camera. This Virtual Camera appears in Zoom as webcam and is how we will send everything, videos and camera shots, to Zoom. 
 
-<img src="https://obsproject.com/assets/images/features-new/hero.png" alt="Default OBS Layout" max width="700">
+<img src="https://obsproject.com/assets/images/features-new/hero.png" alt="Default OBS Layout" max width="800">
 
 The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.
 
