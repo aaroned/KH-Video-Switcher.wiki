@@ -1,4 +1,4 @@
-# How does it work?
+# How does it work
 
 KH switcher can be explained simply as an interface to control a piece of software commonly called OBS (Open Broadcaster Software) and a way of switching between programs commonly used during a congregation meeting.
 
