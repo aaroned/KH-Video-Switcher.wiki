@@ -76,7 +76,7 @@ To create a scene in OBS, follow these steps:
 
 As an example here is a list of some scenes that we might create for a typical installation:
 
-![Screenshot 2023-06-08 at 3.47.03 pm.png](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ScenesOBS.png)
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ScenesOBS.png" alt="OBS Scenes">
 
 - Media
     
@@ -99,8 +99,7 @@ As an example here is a list of some scenes that we might create for a typical i
     For the “FTB”, or Fade to Black, scene we simply want an empty scene which by default has a black background. This is used to switch to in-between parts while the microphone is being adjusted if desired. 
     
 
->
-💡 TIP: These scenes can but customised and seperate scenes should be created for all presets that you wish to use. It would be wise however to keep this list as simple as possible to avoid confusion and mistakes.
+>💡 TIP: These scenes can but customised and seperate scenes should be created for all presets that you wish to use. It would be wise however to keep this list as simple as possible to avoid confusion and mistakes.
 
 
 ## Add Sources
@@ -168,48 +167,20 @@ When we change scene in OBS the desire is for the camera to automatically move t
 Add a browser source by following the instructions [here](https://www.notion.so/KH-Switcher-5fea556b656e46c0a48992fc7702e412?pvs=21). In the URL box paste the following address with the appropriate details replaced. 
 
 ```html
-http://[camera ip]/cgi-bin/ptzctrl.cgi?ptzcmd&poscall&[position number]
+http://[cameraip]/cgi-bin/ptzctrl.cgi?ptzcmd&poscall&[position number]
 ```
 
-<aside>
-⚠️ Remember to tick the "Refresh browser when scene becomes active" toggle as this will mean the preset is called for each time the scene is selected
+>⚠️ Remember to tick the "Refresh browser when scene becomes active" toggle as this will mean the preset is called for each time the scene is selected
 
-</aside>
+>⚠️ Remember to set a static ip address for the camera in the router config so that the ip address remains the same
 
-<aside>
-⚠️ Remember to set a static ip address for the camera in the router config so that the ip address remains the same
-
-</aside>
 
 A full list of all the possible commands is found in the PTZ Optics documentation below:
 
-[PTZOptics HTTP-CGI Commands.pdf](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/PTZOptics_HTTP-CGI_Commands.pdf)
-
-# Installing KH Switcher
-
-Unlike most programs that we install and follow a setup wizard, KH Switcher must be be manually installed. The following instructions will guide you through this step.
-
-We want to prepare the location for the program to be installed. This can be theoretically anywhere but best practise would be to install it to a common place along side our other programs. There are two options:
-
-```html
-C:Program Files\[Create Folders Here]
-```
-
-```html
-C:Users\[Account Name]\AppData\local\[Create Folders Here]
-```
-
-In the directory that we choose to install the program in we need to create two folders and give them a name to identify them. For example we might call one folder “KH Switcher Media” and the other “KH Switcher Zoom”.
-
-Once created the installation files should be copy and pasted into each of these folders. The files should be the same in each folder, we will edit the configuration file to setup the individual instances of the program. 
-
-<aside>
-⚠️ Remember to do this
-
-</aside>
+[PTZOptics HTTP-CGI Commands.pdf](https://ptzoptics.com/wp-content/uploads/2020/11/PTZOptics-HTTP-CGI-Commands-Rev-1_4-8-20.pdf)
 
 ### Resources
 
-To control the camera and change setting the legacy version of the PTZoptics software can sometimes be preffered. This software is linked below to save the hassle of downloading from the official website.
+To control the camera and change settings the legacy version of the PTZoptics software can sometimes be preffered. This software is linked below to make it easier to find on the official website.
 
-[PTZOptics PTZ Controller 1.4.1.zip](https://drive.google.com/file/d/1Z8zJehvnmy6YQnZf75dSYxhnu0vpn9un/view?usp=sharing)
+[PTZOptics PTZ Controller](https://ptzoptics.com/app-download/)
