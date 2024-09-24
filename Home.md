@@ -1,5 +1,7 @@
 # Welcome to the KH Switcher wiki!
 
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max height="200">
+
 To get started find a topic below:
 
 * [How Does KH Switcher Work](#How-does-it-work)
@@ -16,21 +18,22 @@ There are three key parts to the setup that work together:
 
 1. OBS
 2. KH Switcher running in server mode
-    
-    ![KH Switcher when running in server mode.](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerExample.png)
-    
-    KH Switcher when running in server mode.
+
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" height="125">
+
+   _KH Switcher when running in server mode._
     
 3. KH Switcher running in client mode
-    
-    ![Example of what KH Switcher may look like when running in client mode.](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ClientExample.png)
-    
-    Example of what KH Switcher may look like when running in client mode.
+
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" height="125">
+
+   _Example of what KH Switcher may look like when running in client mode._
     
 
 The program KH Switcher can be setup to run as either a server or client by changing the configuration file. As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. 
 
-![Server and Client Diagram](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerClientDiagram.png)
+
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max height="250">
 
 For example, a congregation may have two individual computers, one acting as the main media computer, and another that a brother operates to be a zoom attendant. In this situation OBS and KH Switcher (Sever) is installed on the media computer as this is where the camera and audio are connected and zoom is hosted. The brother operating this computer has three buttons and is in charge of selecting what is shown on the Kingdom Hall monitors (JW Library, Only M, Zoom). 
 
@@ -54,7 +57,7 @@ OBS, or Open Broadcaster Software, is a free and open-source software for video 
 
 As we have already discussed, KH Switcher is like a remote control for OBS. It talks to OBS and switches between different camera views or video sources that we set up. OBS then sends the video feed to Zoom using a tool built into OBS called a Virtual Camera. This Virtual Camera appears in Zoom as webcam and is how we will send everything, videos and camera shots, to Zoom. 
 
-![The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.](https://obsproject.com/assets/images/features-new/hero.png)
+<img src="https://obsproject.com/assets/images/features-new/hero.png" alt="Default OBS Layout" max width="700">
 
 The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.
 
@@ -160,8 +163,7 @@ When we change scene in OBS the desire is for the camera to automatically move t
 >💡 TIP: When setting presets its often better to have a slightly wider shot to accomodate the tallest and shortest participants rather than multiple presets that are zoomed in close.
 
 
-
-![PTZ Camera](https://m.media-amazon.com/images/I/5110V6h15xL.jpg)
+<img src="https://m.media-amazon.com/images/I/5110V6h15xL.jpg" alt="PTZ Camera" width="300" height="auto">
 
 Add a browser source by following the instructions [here](https://www.notion.so/KH-Switcher-5fea556b656e46c0a48992fc7702e412?pvs=21). In the URL box paste the following address with the appropriate details replaced. 
 
