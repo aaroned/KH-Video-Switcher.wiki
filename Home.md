@@ -17,20 +17,20 @@ There are three key parts to the setup that work together:
 1. OBS
 2. KH Switcher running in server mode
     
-    ![KH Switcher when running in server mode.](https://picsum.photos/200/300)
+    ![KH Switcher when running in server mode.](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerExample.png)
     
     KH Switcher when running in server mode.
     
 3. KH Switcher running in client mode
     
-    ![Example of what KH Switcher may look like when running in client mode.](https://picsum.photos/200/300)
+    ![Example of what KH Switcher may look like when running in client mode.](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ClientExample.png)
     
     Example of what KH Switcher may look like when running in client mode.
     
 
 The program KH Switcher can be setup to run as either a server or client by changing the configuration file. As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. 
 
-![Server and Client Diagram](https://picsum.photos/200/300)
+![Server and Client Diagram](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerClientDiagram.png)
 
 For example, a congregation may have two individual computers, one acting as the main media computer, and another that a brother operates to be a zoom attendant. In this situation OBS and KH Switcher (Sever) is installed on the media computer as this is where the camera and audio are connected and zoom is hosted. The brother operating this computer has three buttons and is in charge of selecting what is shown on the Kingdom Hall monitors (JW Library, Only M, Zoom). 
 
@@ -73,7 +73,7 @@ To create a scene in OBS, follow these steps:
 
 As an example here is a list of some scenes that we might create for a typical installation:
 
-![Screenshot 2023-06-08 at 3.47.03 pm.png](https://picsum.photos/200/300)
+![Screenshot 2023-06-08 at 3.47.03 pm.png](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ScenesOBS.png)
 
 - Media
     
@@ -149,9 +149,9 @@ To mask the movement of the PTZ camera and give a clean fade between shots, we w
 2. Upload the video file to the stinger configuration page and set the transition time to 500ms.
 3. Click "OK" to add the stinger to the list of available transitions and ensure that it his select from the dropdown in the “Scene Transition” area.
 
-[Stinger90 Quick.mov](https://picsum.photos/200/300)
+[Stinger90 Quick.mov](https://github.com/aaroned/KH-Video-Switcher/raw/refs/heads/Installer/Support/Stinger%20Files/Stinger90%20Quick.mov)
 
-[Stinger120 Quick.mov](https://picsum.photos/200/300)
+[Stinger120 Quick.mov](https://github.com/aaroned/KH-Video-Switcher/raw/refs/heads/Installer/Support/Stinger%20Files/Stinger120%20Quick.mov)
 
 # Using a PTZ Camera
 
@@ -161,7 +161,7 @@ When we change scene in OBS the desire is for the camera to automatically move t
 
 
 
-![https://m.media-amazon.com/images/I/5110V6h15xL.jpg](https://picsum.photos/200/300)
+![PTZ Camera](https://m.media-amazon.com/images/I/5110V6h15xL.jpg)
 
 Add a browser source by following the instructions [here](https://www.notion.so/KH-Switcher-5fea556b656e46c0a48992fc7702e412?pvs=21). In the URL box paste the following address with the appropriate details replaced. 
 
@@ -181,7 +181,7 @@ http://[camera ip]/cgi-bin/ptzctrl.cgi?ptzcmd&poscall&[position number]
 
 A full list of all the possible commands is found in the PTZ Optics documentation below:
 
-[PTZOptics HTTP-CGI Commands.pdf](https://picsum.photos/200/300)
+[PTZOptics HTTP-CGI Commands.pdf](https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/PTZOptics_HTTP-CGI_Commands.pdf)
 
 # Installing KH Switcher
 
