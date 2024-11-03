@@ -14,12 +14,13 @@ To get started find a topic below:
 * [How Does KH Switcher Work](#How-does-it-work)
 * [Configure KH Switcher](#Configure-KH-Switcher)
 * [Configuring OBS](#Configuring-OBS)
+* [Connecting KH Switcher Media to OBS](#Connecting-KH-Switcher-Media-to-OBS)
 * [Creating Scenes](#Creating-Scenes)
 * [Using a PTZ Camera](#Using-a-PTZ-Camera)
 
 # How Does KH Switcher Work
 
-KH switcher can be explained simply as an interface to control a piece of software commonly called OBS (Open Broadcaster Software) and a way of switching between programs commonly used during a congregation meeting.
+KH switcher can be explained simply as controller for OBS (Open Broadcaster Software) and a way of switching between programs used during a congregation meeting. Using OBS scenes, KH switcher makes it easy to switch between camera angles and media to create a quality stream sent to remote meeting participants. It also makes it simple to control what program is being displayed on the monitors inside the Kingdom Hall. 
 
 There are three key parts to the setup that work together:
 
@@ -37,7 +38,7 @@ There are three key parts to the setup that work together:
    _Example of what KH Switcher may look like when running in client mode._
     
 
-The program KH Switcher can be setup to run as either a server or client by changing the configuration file. As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. 
+As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. The program KH Switcher can be configured to run as either a server or client by changing the configuration file however using the install wizard allows you to choose which components of KH Switcher you wish to install. 
 
 
 <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max-width="800">
@@ -56,7 +57,13 @@ Now that we understand the basics of of the two versions of KH Switcher and how 
 
 # Configuring KH Switcher
 
-Write installation and configuration instructions here. 
+The primary way of installing KH Switcher is using the installation file and following the setup wizard. To get started visit the [Releases](https://github.com/aaroned/KH-Video-Switcher/releases/tag/Release) page to download the latest .exe file.  
+
+Once downloaded open the file with administrator privileges and follow the prompts. The installer by default will install both KH Switcher Media and KH Switcher Zoom but you may change this option during the installation depending on your needs. 
+
+During the installation a batch file will run automatically to open the local network port 7004 needed for communication between KH Switcher Media and KH Switcher Zoom.
+
+Once installed you should have a new desktop shortcut for each KH Switcher component installed. In there default configuration they will not operate out of the box because the OBS web-socket details need to be configured. The next section will cover this. 
 
 # Configuring OBS
 
@@ -64,13 +71,26 @@ OBS, or Open Broadcaster Software, is a free and open-source software for video 
 
 As we have already discussed, KH Switcher is like a remote control for OBS. It talks to OBS and switches between different camera views or video sources that we set up. OBS then sends the video feed to Zoom using a tool built into OBS called a Virtual Camera. This Virtual Camera appears in Zoom as webcam and is how we will send everything, videos and camera shots, to Zoom. 
 
-<img src="https://obsproject.com/assets/images/features-new/hero.png" alt="Default OBS Layout" max-width="800">
+<img src="https://obsproject.com/assets/images/features-new/hero.png" alt="Default OBS Layout" width="400">
 
 The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.
 
-For our purposes we want to create a set of scenes with different camera shots and also a scene to show what media is being played on the hall monitors. Scenes are essentially collections of sources that can be switched between during a live stream or recording. Sources are the individual elements that make up a scene, such as video capture devices or display captures. OBS allows users to mix and match sources to create unique scenes that can be switched between seamlessly during a live stream or recording.
+# Connecting KH Switcher Media to OBS
+To begin we need to establish communication between OBS and KH Switcher Media. OBS version 30 or later comes included with WebSocket version 5.0 pre installed. To enable this feature click on the "Tools" menu item at the top of OBS and select "WebSocket Server Settings". Click the top checkbox to enable the server and make note of the server password by clicking the "Show Connection Info" button. 
+
+KH Switcher Media now needs to be configured to use the correct server password. To do this find the configuration file in the installation directory. (By default this is C:/Program Files (x86)/KH Switcher/ KH Switcher Media/)
+
+Change the "OBSPassword" variable to the server password given in your OBS WebSocket settings. Save the file and open KH Switcher Media to confirm connection. If successful connection info will be shown in the WebSocket Server Settings section of OBS. 
+
+>💡 TIP: If you are having trouble saving the configuration file try first opening the Notepad program as windows administrator. Click File and the Open and navigate to the correct file you wish to edit. 
+
+That's it! KH Switcher should now be connected to OBS. If you wish to install OBS, KH Switcher Media, and KH Switcher Zoom across multiple computers, you will need to make further configuration changes. For example, if KH Switcher Zoom is installed on a seperate computer, edit the "ServerURL" variable in the configuration file of KH Switcher Zoom. Simply replace the section "localhost" with the IP address of the computer that has the KH Switcher Media (Server) running. 
+
+> ⚠️ Important: Ensure that the computer you are connecting to has a static IP address. Best practice is to assign both computers and any PTZ cameras a static IP in your routers settings. 
 
 # Creating Scenes
+
+For our purposes we want to create a set of scenes with different camera shots and also a scene to show what media is being played on the hall monitors. Scenes are essentially collections of sources that can be switched between during a live stream or recording. Sources are the individual elements that make up a scene, such as video capture devices or display captures. OBS allows users to mix and match sources to create unique scenes that can be switched between seamlessly during a live stream or recording.
 
 To create a scene in OBS, follow these steps:
 
