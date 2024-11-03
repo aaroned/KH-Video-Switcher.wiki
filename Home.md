@@ -1,6 +1,6 @@
 # Welcome to the KH Switcher wiki!
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max-width="800">
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max-width="800">
 
 ***
 
@@ -26,13 +26,13 @@ There are three key parts to the setup that work together:
 1. OBS
 2. KH Switcher running in server mode
 
-   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" max-height="125">
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" max-height="125">
 
    _KH Switcher when running in server mode._
     
 3. KH Switcher running in client mode
 
-   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" max-height="125">
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" max-height="125">
 
    _Example of what KH Switcher may look like when running in client mode._
     
@@ -40,7 +40,7 @@ There are three key parts to the setup that work together:
 The program KH Switcher can be setup to run as either a server or client by changing the configuration file. As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. 
 
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max-width="800">
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max-width="800">
 
 For example, a congregation may have two individual computers, one acting as the main media computer, and another that a brother operates to be a zoom attendant. In this situation OBS and KH Switcher (Sever) is installed on the media computer as this is where the camera and audio are connected and zoom is hosted. The brother operating this computer has three buttons and is in charge of selecting what is shown on the Kingdom Hall monitors (JW Library, Only M, Zoom). 
 
@@ -83,7 +83,7 @@ To create a scene in OBS, follow these steps:
 
 As an example here is a list of some scenes that we might create for a typical installation:
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/Installer/Support/Readme%20Images/ScenesOBS.png" alt="OBS Scenes">
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ScenesOBS.png" alt="OBS Scenes">
 
 - Media
     
@@ -158,9 +158,9 @@ To mask the movement of the PTZ camera and give a clean fade between shots, we w
 2. Upload the video file to the stinger configuration page and set the transition time to 500ms.
 3. Click "OK" to add the stinger to the list of available transitions and ensure that it his select from the dropdown in the “Scene Transition” area.
 
-[Stinger90 Quick.mov](https://github.com/aaroned/KH-Video-Switcher/raw/refs/heads/Installer/Support/Stinger%20Files/Stinger90%20Quick.mov)
+[Stinger90 Quick.mov](https://github.com/aaroned/KH-Video-Switcher/raw/refs/heads/master/Support/Stinger%20Files/Stinger90%20Quick.mov)
 
-[Stinger120 Quick.mov](https://github.com/aaroned/KH-Video-Switcher/raw/refs/heads/Installer/Support/Stinger%20Files/Stinger120%20Quick.mov)
+[Stinger120 Quick.mov](https://github.com/aaroned/KH-Video-Switcher/raw/refs/heads/master/Support/Stinger%20Files/Stinger120%20Quick.mov)
 
 # Using a PTZ Camera
 
@@ -188,6 +188,6 @@ A full list of all the possible commands is found in the PTZ Optics documentatio
 
 ### Resources
 
-To control the camera and change settings the legacy version of the PTZoptics software can sometimes be preffered. This software is linked below to make it easier to find on the official website.
+To control the camera and change settings the legacy version of the PTZOptics software can sometimes be preffered. This software is linked below to make it easier to find on the official website.
 
 [PTZOptics PTZ Controller](https://ptzoptics.com/app-download/)
