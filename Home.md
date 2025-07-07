@@ -11,11 +11,6 @@ This wiki is currently a work in progress. Content may be incomplete, outdated, 
 
 Contents:
 1. [How Does KH Switcher Work](#How-does-it-work)
-[Configure KH Switcher](#Configure-KH-Switcher)
-[Configuring OBS](#Configuring-OBS)
-[Connecting KH Switcher Media to OBS](#Connecting-KH-Switcher-Media-to-OBS)
-[Creating Scenes](#Creating-Scenes)
-[Using a PTZ Camera](#Using-a-PTZ-Camera)
 
 # How Does KH Switcher Work
 
@@ -37,7 +32,7 @@ There are three key parts to the setup that work together:
    _Example of what KH Switcher may look like when running in client mode._
     
 
-As depicted in the diagram below the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. The program KH Switcher can be configured to run as either a server or client by changing the configuration file however using the install wizard allows you to choose which components of KH Switcher you wish to install. 
+As depicted in the diagram below, the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. The program KH Switcher can be configured to run as either a server or client by changing the configuration file however using the install wizard allows you to choose which components of KH Switcher you wish to install. 
 
 
 <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max-width="800">
