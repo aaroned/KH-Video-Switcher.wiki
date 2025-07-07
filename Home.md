@@ -9,14 +9,13 @@ This wiki is currently a work in progress. Content may be incomplete, outdated, 
 
 ***
 
-To get started find a topic below:
-
-* [How Does KH Switcher Work](#How-does-it-work)
-* [Configure KH Switcher](#Configure-KH-Switcher)
-* [Configuring OBS](#Configuring-OBS)
-* [Connecting KH Switcher Media to OBS](#Connecting-KH-Switcher-Media-to-OBS)
-* [Creating Scenes](#Creating-Scenes)
-* [Using a PTZ Camera](#Using-a-PTZ-Camera)
+Contents:
+1. [How Does KH Switcher Work](#How-does-it-work)
+[Configure KH Switcher](#Configure-KH-Switcher)
+[Configuring OBS](#Configuring-OBS)
+[Connecting KH Switcher Media to OBS](#Connecting-KH-Switcher-Media-to-OBS)
+[Creating Scenes](#Creating-Scenes)
+[Using a PTZ Camera](#Using-a-PTZ-Camera)
 
 # How Does KH Switcher Work
 
@@ -87,7 +86,14 @@ Change the "OBSPassword" variable to the server password given in your OBS WebSo
 That's it! KH Switcher should now be connected to OBS. 
 
 ### Using KH Switcher Across Two Computers
-If you wish to install OBS, KH Switcher Media, and KH Switcher Zoom across multiple computers, you will need to make further configuration changes. For example, if KH Switcher Zoom is installed on a seperate computer, edit the "ServerURL" variable in the configuration file of KH Switcher Zoom. Simply replace the section "localhost" with the IP address of the computer that has the KH Switcher Media (Server) running. 
+If you wish to install OBS, KH Switcher Media, and KH Switcher Zoom across multiple computers, you will need to make further configuration changes. For example, if KH Switcher Zoom is installed on a seperate computer, edit the "ServerURL" variable in the configuration file of KH Switcher Zoom. Simply replace "localhost" with the IP address of the computer that has the KH Switcher Media (Server) running. 
+
+```
+Example:
+
+<add key="ServerURL" value="http://localhost:7004/" /> would become <add key="ServerURL" value="http://192.168.0.5:7004/" /> 
+```
+
 
 > ⚠️ Important: Ensure that the computer you are connecting to has a static IP address. Best practice is to assign both computers and any PTZ cameras a static IP in your routers settings. 
 
