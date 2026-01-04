@@ -1,63 +1,94 @@
-# Welcome to the KH Switcher wiki!
+# Welcome to the KH Switcher Wiki!
 
 <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max-width="800">
 
-***
+---
 
-⚠️ Warning: Under Construction ⚠️<br>
-This wiki is currently a work in progress. Content may be incomplete, outdated, or subject to change. Please check back later for updates, and feel free to reach out if you have any questions or need assistance!
+> [!warning]
+> This wiki is a work in progress. Some sections may be incomplete or change over time. Feel free to reach out if you have any questions or need assistance!
 
-***
+# What is KH Switcher?
 
-Contents:
-1. [How Does KH Switcher Work](#How-does-it-work)
+**KH Switcher** is a simple control program that works with **OBS (Open Broadcaster Software)** to manage what is shown:
+- On the **Kingdom Hall monitors**, and
+- To those connected via **Zoom**.
 
-# How Does KH Switcher Work
+Think of KH Switcher as a **remote control for OBS**. This combination makes it easy to switch between **camera angles**, control a **PTZ camera** and share **media**, all while giving operators clear and simple controls.
 
-KH switcher can be explained simply as controller for OBS (Open Broadcaster Software) and a way of switching between programs used during a congregation meeting. Using OBS scenes, KH switcher makes it easy to switch between camera angles and media to create a quality stream sent to remote meeting participants. It also makes it simple to control what program is being displayed on the monitors inside the Kingdom Hall. 
+# How Everything Works Together
 
-There are three key parts to the setup that work together:
-
-1. OBS
-2. KH Switcher running in server mode
+There are three key parts:
+1. **OBS** - Does the video mixing and sends mix to Zoom
+2. **KH Switcher Media (Server)** - Connects to OBS
 
    <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" max-height="125">
 
    _KH Switcher when running in server mode._
     
-3. KH Switcher running in client mode
+3. **KH Switcher Zoom (Client)** – Sends commands to KH Switcher Media
 
    <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" max-height="125">
 
    _Example of what KH Switcher may look like when running in client mode._
     
 
-As depicted in the diagram below, the server version of the program talks directly to OBS while the client version speaks through the server. This setup enables the programs to operate in a variety of ways and even gives flexibility for the programs to be operated from different computers. The program KH Switcher can be configured to run as either a server or client by changing the configuration file however using the install wizard allows you to choose which components of KH Switcher you wish to install. 
-
+As depicted in the diagram below, commands from KH Switcher Zoom (Client) travel over the local network to KH Switcher Media (Server), which then tells OBS what to do. 
 
 <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max-width="800">
 
-For example, a congregation may have two individual computers, one acting as the main media computer, and another that a brother operates to be a zoom attendant. In this situation OBS and KH Switcher (Sever) is installed on the media computer as this is where the camera and audio are connected and zoom is hosted. The brother operating this computer has three buttons and is in charge of selecting what is shown on the Kingdom Hall monitors (JW Library, Only M, Zoom). 
+# Why Are There Two Versions of KH Switcher?
+Splitting KH Switcher into **Media** and **Zoom** allows flexibility:
+- One computer can control hall displays
+- Another computer can control Zoom output
+- Or both can run on the same computer
 
-The zoom attendant computer has the KH Switcher (Client) installed as he is in charge of what those on zoom see. The client version is fully customisable but generally has buttons to change between displaying media, the podium, and other preset camera shots. These commands are sent over the local network to the media computer.
+## Two Computer Setup Example
+- **Media Computer**
+    - Runs OBS
+    - Runs KH Switcher Media
+    - Connected to cameras, audio, and hall displays
+- **Zoom Attendant Computer**
+    - Runs KH Switcher Zoom
+    - Chooses what Zoom participants see 
 
 Both versions of this program can also be installed and operated from the same computer. The key is really to understanding why the program is split in two as this enables you to make best use of it in your congregation’s circumstances. 
 
 
->💡 TIP: Because of the clients reliance on the server, and the servers reliance on OBS, the programs have to be started in the corrected order for things to connect properly. Therefore to avoid errors always open the programs in this order: (1st) OBS, (2nd)Server, (3rd)Client. This is true weather they are installed on the same computer or across multiple computers.
+> [!important]
+> **Startup Order Matters:** Because each part of KH Switcher relies on another, always start the programs in this order: **1.** OBS **2.** KH Switcher Media **3.** KH Switcher Zoom. This is true weather they are installed on the same computer or across multiple computers.
 
 
-Now that we understand the basics of of the two versions of KH Switcher and how they work in conjunction with OBS, we will give them a more friendly name to know them by. KH Switcher (Server) is commonly installed on the media computer so will therefore be referred to as KH Switcher Media in the remainder of this documentation. Likewise, KH Switcher (Client) chooses what is sent to Zoom and therefore we will refer to it as KH Switcher Zoom.
+# Friendly Names Used in This Wiki
 
-# Configuring KH Switcher
+To keep things simple:
+- **KH Switcher Media** = Server (controls OBS)
+- **KH Switcher Zoom** = Client (controls Zoom output)
 
-The primary way of installing KH Switcher is using the installation file and following the setup wizard. To get started visit the [Releases](https://github.com/aaroned/KH-Video-Switcher/releases/tag/Release) page to download the latest .exe file.  
+These names are used throughout the rest of this documentation.
 
-Once downloaded open the file with administrator privileges and follow the prompts. The installer by default will install both KH Switcher Media and KH Switcher Zoom but you may change this option during the installation depending on your needs. 
+# Installing KH Switcher
 
-During the installation a batch file will run automatically to open the local network port 7004 needed for communication between KH Switcher Media and KH Switcher Zoom.
+## Download
+Download the latest installer from the **Releases** page:
 
-Once installed you should have a new desktop shortcut for each KH Switcher component installed. In there default configuration they will not operate out of the box because the OBS web-socket details need to be configured. The next section will cover this. 
+https://github.com/aaroned/KH-Video-Switcher/releases
+
+## Installation Steps
+
+1. Right‑click the installer and choose **Run as Administrator**
+2. Follow the setup wizard
+3. Choose whether to install:
+    - KH Switcher Media
+    - KH Switcher Zoom
+    - Or both
+
+During installation, Windows Firewall will automatically be configured to allow communication on **port 7004**.
+
+After installation, desktop shortcuts will be created for each component.
+
+>[!important]
+>KH Switcher will not work yet. OBS must be configured first.
+
 
 # Configuring OBS
 
@@ -90,7 +121,8 @@ Example:
 ```
 
 
-> ⚠️ Important: Ensure that the computer you are connecting to has a static IP address. Best practice is to assign both computers and any PTZ cameras a static IP in your routers settings. 
+> [!important]
+> Ensure that the computer you are connecting to has a static IP address. Best practice is to assign both computers and any PTZ cameras a static IP in your routers settings. 
 
 # Creating Scenes
 
@@ -130,7 +162,8 @@ As an example here is a list of some scenes that we might create for a typical i
     For the “FTB”, or Fade to Black, scene we simply want an empty scene which by default has a black background. This is used to switch to in-between parts while the microphone is being adjusted if desired. 
     
 
->💡 TIP: These scenes can but customised and seperate scenes should be created for all presets that you wish to use. It would be wise however to keep this list as simple as possible to avoid confusion and mistakes.
+> [!tip]
+> These scenes can but customised and seperate scenes should be created for all presets that you wish to use. It would be wise however to keep this list as simple as possible to avoid confusion and mistakes.
 
 
 ## Add Sources
@@ -190,7 +223,8 @@ To mask the movement of the PTZ camera and give a clean fade between shots, we w
 
 When we change scene in OBS the desire is for the camera to automatically move to the right camera position. To achieve this we first need to save all of our presets we will require.
 
->💡 TIP: When setting presets its often better to have a slightly wider shot to accomodate the tallest and shortest participants rather than multiple presets that are zoomed in close.
+> [!tip]
+> When setting presets its often better to have a slightly wider shot to accomodate the tallest and shortest participants rather than multiple presets that are zoomed in close.
 
 
 <img src="https://m.media-amazon.com/images/I/5110V6h15xL.jpg" alt="PTZ Camera" width="300" height="auto">
@@ -201,9 +235,11 @@ Add a browser source by following the instructions [here](https://www.notion.so/
 http://[cameraip]/cgi-bin/ptzctrl.cgi?ptzcmd&poscall&[position number]
 ```
 
->⚠️ Remember to tick the "Refresh browser when scene becomes active" toggle as this will mean the preset is called for each time the scene is selected
+> [!important]
+> Remember to tick the "Refresh browser when scene becomes active" toggle as this will mean the preset is called for each time the scene is selected
 
->⚠️ Remember to set a static ip address for the camera in the router config so that the ip address remains the same
+> [!important]
+> Remember to set a static ip address for the camera in the router config so that the ip address remains the same
 
 
 A full list of all the possible commands is found in the PTZ Optics documentation below:
@@ -215,3 +251,8 @@ A full list of all the possible commands is found in the PTZ Optics documentatio
 To control the camera and change settings the legacy version of the PTZOptics software can sometimes be preffered. This software is linked below to make it easier to find on the official website.
 
 [PTZOptics PTZ Controller](https://ptzoptics.com/app-download/)
+
+# Advanced Notes
+
+KH Switcher can be configured to run as either a server or client by changing the configuration file however using the install wizard allows you to choose which components of KH Switcher you wish to install. 
+
