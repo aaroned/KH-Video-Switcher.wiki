@@ -34,7 +34,10 @@ There are three key parts:
 
 As depicted in the diagram below, commands from KH Switcher Zoom (Client) travel over the local network to KH Switcher Media (Server), which then tells OBS what to do. 
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerClientDiagram.png" alt="Server and Client Diagram" max-width="800">
+```mermaid
+flowchart LR
+A("OBS") <---> B("KH Switcher Media (Sever)") <--> C("KH Switcher Zoom (Client)")
+```
 
 # Why Are There Two Versions of KH Switcher?
 Splitting KH Switcher into **Media** and **Zoom** allows flexibility:
