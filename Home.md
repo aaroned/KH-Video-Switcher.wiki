@@ -1,6 +1,6 @@
 # Welcome to the KH Switcher Wiki!
 
-<img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/KHSwitcherHero.jpeg" alt="KH Switcher" max-width="800">
+<img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/hero-v3.png" alt="KH Switcher" width="800">
 
 ---
 
@@ -21,13 +21,13 @@ There are three key parts:
 1. **OBS** - Does the video mixing and sends mix to Zoom
 2. **KH Switcher Media (Server)** - Connects to OBS
 
-   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ServerExample.png" alt="KH Switcher when running in server mode." width="auto" max-height="125">
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/kh-media-v3.png" alt="KH Switcher when running in server mode." height="200">
 
    _KH Switcher when running in server mode._
     
 3. **KH Switcher Zoom (Client)** – Sends commands to KH Switcher Media
 
-   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/ClientExample.png" alt="KH Switcher when running in client mode." width="auto" max-height="125">
+   <img src="https://github.com/aaroned/KH-Video-Switcher/blob/master/Support/Readme%20Images/kh-zoom-v3.png" alt="KH Switcher when running in client mode." height="200">
 
    _Example of what KH Switcher may look like when running in client mode._
     
@@ -58,7 +58,7 @@ Both versions of this program can also be installed and operated from the same c
 
 
 > [!important]
-> **Startup Order Matters:** Because each part of KH Switcher relies on another, always start the programs in this order: **1.** OBS **2.** KH Switcher Media **3.** KH Switcher Zoom. This is true weather they are installed on the same computer or across multiple computers.
+> ****Startup Order (v3.0.0.0+):**** As of v3, you can open KH Switcher in any order — the client will automatically connect once the server and OBS are running. No manual sequencing needed.<br>****If you're on an older version****, start programs in this order: 1. OBS → 2. KH Switcher Media → 3. KH Switcher Zoom. Upgrade to the latest release to remove this requirement.
 
 
 # Friendly Names Used in This Wiki
@@ -104,28 +104,60 @@ As we have already discussed, KH Switcher is like a remote control for OBS. It t
 The layout of OBS can be customised, but by default, it shows the output front and centre with scenes and sources listed below.
 
 # Connecting KH Switcher Media to OBS
-To begin we need to establish communication between OBS and KH Switcher Media. OBS version 30 or later comes included with WebSocket version 5.0 pre installed. To enable this feature click on the "Tools" menu item at the top of OBS and select "WebSocket Server Settings". Click the top checkbox to enable the server and make note of the server password by clicking the "Show Connection Info" button. 
 
-KH Switcher Media now needs to be configured to use the correct server password. To do this find the configuration file in the installation directory. (By default this is C:/Program Files (x86)/KH Switcher/ KH Switcher Media/)
+First, we need to establish communication between OBS and KH Switcher Media. OBS version 30 or later includes WebSocket v5.0 pre-installed. To enable it, click **Tools** in the OBS menu bar and select **WebSocket Server Settings**. Check the top checkbox to enable the server, then click **Show Connection Info** and make note of the server password.
 
-Change the "OBSPassword" variable to the server password given in your OBS WebSocket settings. Save the file and open KH Switcher Media to confirm connection. If successful connection info will be shown in the WebSocket Server Settings section of OBS. 
+**In KH Switcher Media (v3.0.0.0+)**, open **File → Settings → OBS Connection** and enter the server password. You can test the connection to confirm it’s working and then click **Save**.
 
->💡 TIP: If you are having trouble saving the configuration file try first opening the Notepad program as windows administrator. Click File and the Open and navigate to the correct file you wish to edit. 
+<details>
+<summary>⚙️ Older versions — manual config file editing</summary>
 
-That's it! KH Switcher should now be connected to OBS. 
+Locate the configuration file in the installation directory (default: `C:/Program Files (x86)/KH Switcher/KH Switcher Media/`) and update the following two variables in the `<appSettings>` section:
+
+- **`OBSPassword`** — set this to the password shown in OBS's WebSocket Server Settings.
+- **`OBSURL`** — if OBS is running on a different computer, replace `127.0.0.1` with that computer's IP address. Leave it unchanged if OBS is on the same machine.
+
+```xml
+<!-- Before -->
+<add key="OBSURL" value="ws://127.0.0.1:4455" />
+<add key="OBSPassword" value="" />
+
+<!-- After (example) -->
+<add key="OBSURL" value="ws://192.168.0.5:4455" />
+<add key="OBSPassword" value="yourPasswordHere" />
+```
+
+> 💡 **Tip:** If you can't save the file, open Notepad as Windows Administrator, then use **File → Open** to navigate to and edit the config file.
+
+</details>
+
+That's it! KH Switcher should now be connected to OBS.
+
+---
 
 ### Using KH Switcher Across Two Computers
-If you wish to install OBS, KH Switcher Media, and KH Switcher Zoom across multiple computers, you will need to make further configuration changes. For example, if KH Switcher Zoom is installed on a seperate computer, edit the "ServerURL" variable in the configuration file of KH Switcher Zoom. Simply replace "localhost" with the IP address of the computer that has the KH Switcher Media (Server) running. 
 
+If KH Switcher Zoom is installed on a separate computer, you'll need to point it at the machine running KH Switcher Media (the server).
+
+**In KH Switcher Zoom (v3.0.0.0+)**, open **File → Settings → Server Connection** and replace `localhost` with the IP address of the server computer. You can test the connection to confirm it’s working and then click **Save**.
+
+<details>
+<summary>⚙️ Older versions — manual config file editing</summary>
+
+In the KH Switcher Zoom configuration file, update the `ServerURL` variable:
+
+```xml
+<!-- Before -->
+<add key="ServerURL" value="http://localhost:7004/" />
+
+<!-- After -->
+<add key="ServerURL" value="http://192.168.0.5:7004/" />
 ```
-Example:
 
-<add key="ServerURL" value="http://localhost:7004/" /> would become <add key="ServerURL" value="http://192.168.0.5:7004/" /> 
-```
-
+</details>
 
 > [!important]
-> Ensure that the computer you are connecting to has a static IP address. Best practice is to assign both computers and any PTZ cameras a static IP in your routers settings. 
+> Ensure the server computer has a **static IP address**. Best practice is to assign static IPs to both computers and any PTZ cameras via your router's settings.
 
 # Creating Scenes
 
